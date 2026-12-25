@@ -1,16 +1,39 @@
-## Hi there 👋
+# Olá, sou dkarllosdev 👋
 
-<!--
-**dkarllosdev/dkarllosdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Suporte de TI | Automação, IA e Dados**
 
-Here are some ideas to get you started:
+Sou graduado em Análise e Desenvolvimento de Sistemas, com experiência em suporte N2, infraestrutura e resolução de problemas. Estou direcionando minha carreira para automação, inteligência artificial e desenvolvimento de soluções orientadas a dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tecnologias
+
+| Área | Ferramentas e tecnologias |
+| --- | --- |
+| Backend e APIs | Python, FastAPI, REST, Pydantic |
+| Frontend | React, Next.js |
+| Dados | SQL, PostgreSQL, SQLite, Pandas |
+| Automação e IA | PowerShell, n8n, Gemini API, agentes de IA |
+| Infraestrutura e deploy | Git, GitHub, Windows Server, Railway, Vercel, Render |
+
+## 🚀 Projetos de portfólio
+
+- **ClassificadorSuporteIA:** API de classificação de chamados de TI com IA, histórico e dashboard.
+- **Data Guard:** solução de análise e observabilidade de dados, com identificação de problemas de qualidade e mudanças de esquema.
+
+Os repositórios desta nova conta serão organizados e publicados progressivamente.
+
+## 🎓 Certificações e formação
+
+- Análise e Desenvolvimento de Sistemas (ADS)
+- ITIL 4 Foundation
+- HDI Support Center Analyst (HDI-SCA)
+- Microsoft MD-100
+
+## 🎯 Foco atual
+
+- Automatizar processos e reduzir tarefas repetitivas.
+- Construir APIs e aplicações com IA aplicada a problemas reais.
+- Evoluir em arquitetura, testes, segurança e qualidade de dados.
+
+---
+
+*From IT support to intelligent automation.*
